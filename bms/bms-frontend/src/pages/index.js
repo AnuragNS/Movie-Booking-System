@@ -1,0 +1,14 @@
+export { default as HomePage } from "./HomePage.jsx";
+export { default as MoviesPage } from "./MoviesPage.jsx";
+export { default as MovieDetailPage } from "./MovieDetailPage.jsx";
+export { default as SeatSelectionPage } from "./SeatSelectionPage.jsx";
+export { default as BookingConfirmationPage } from "./BookingConfirmationPage.jsx";
+export { default as MyBookingsPage } from "./MyBookingsPage.jsx";
+export { default as LoginPage } from "./LoginPage.jsx";
+export { default as RegisterPage } from "./RegisterPage.jsx";
+export { default as ProfilePage } from "./ProfilePage.jsx";
+export { default as AdminDashboard } from "./admin/AdminDashboard.jsx";
+export { default as AdminMovies } from "./admin/AdminMovies.jsx";
+export { default as AdminTheaters } from "./admin/AdminTheaters.jsx";
+export { default as AdminShows } from "./admin/AdminShows.jsx";
+export { default as QuickBookPage } from "./QuickBookPage.jsx";
